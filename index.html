@@ -3,9 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Commission Solution</title>
+
+<title>Bottled Buko Juice Commission</title>
 
 <style>
+
 *{
     margin:0;
     padding:0;
@@ -20,27 +22,28 @@ body{
 }
 
 .container{
-    max-width:800px;
+    max-width:850px;
     margin:auto;
     background:#fff;
     padding:30px;
     border-radius:12px;
-    box-shadow:0 4px 12px rgba(0,0,0,.1);
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
 }
 
 h1{
     text-align:center;
     color:#2e8b57;
-    margin-bottom:20px;
+    margin-bottom:25px;
 }
 
 h2{
+    color:#2e8b57;
     margin-top:25px;
-    color:#444;
+    margin-bottom:10px;
 }
 
 p{
-    line-height:1.7;
+    line-height:1.8;
 }
 
 table{
@@ -51,7 +54,8 @@ table{
 
 th,td{
     border:1px solid #ddd;
-    padding:10px;
+    padding:12px;
+    text-align:left;
 }
 
 th{
@@ -59,20 +63,40 @@ th{
     color:white;
 }
 
+tr:nth-child(even){
+    background:#f9f9f9;
+}
+
 .result{
-    background:#eef9f0;
+    margin-top:25px;
     padding:15px;
-    border-left:5px solid #2e8b57;
-    margin-top:20px;
-    border-radius:6px;
+    background:#eaf8ed;
+    border-left:6px solid #2e8b57;
+    border-radius:8px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 20px;
+    background:#2e8b57;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.2s;
+}
+
+.btn:hover{
+    background:#246d46;
 }
 
 footer{
     text-align:center;
-    margin-top:30px;
-    color:gray;
+    margin-top:35px;
+    color:#777;
     font-size:14px;
 }
+
 </style>
 
 </head>
@@ -92,6 +116,7 @@ It is refreshing and good for the body.
 <h2>Given</h2>
 
 <table>
+
 <tr>
 <th>Item</th>
 <th>Value</th>
@@ -130,55 +155,55 @@ It is refreshing and good for the body.
 </tr>
 
 <tr>
-<td>Total Sales</td>
+<td>1. Total Sales</td>
 <td>150 × ₱120.00</td>
 <td>₱18,000.00</td>
 </tr>
 
 <tr>
-<td>Commission</td>
+<td>2. Commission</td>
 <td>₱18,000.00 × 5%</td>
 <td>₱900.00</td>
 </tr>
 
 <tr>
-<td>Gross Income</td>
+<td>3. Gross Income</td>
 <td>₱15,000.00 + ₱900.00</td>
 <td>₱15,900.00</td>
 </tr>
 
 <tr>
-<td>SSS</td>
-<td>5% of Gross Income</td>
+<td>4. SSS</td>
+<td>₱15,900.00 × 5%</td>
 <td>₱795.00</td>
 </tr>
 
 <tr>
-<td>PhilHealth</td>
-<td>2.5% of Gross Income</td>
+<td>5. PhilHealth</td>
+<td>₱15,900.00 × 2.5%</td>
 <td>₱397.50</td>
 </tr>
 
 <tr>
-<td>Pag-IBIG</td>
+<td>6. Pag-IBIG</td>
 <td>Fixed Amount</td>
 <td>₱200.00</td>
 </tr>
 
 <tr>
-<td>Withholding Tax</td>
+<td>7. Withholding Tax</td>
 <td>Exempted</td>
 <td>₱0.00</td>
 </tr>
 
 <tr>
-<td>Total Deductions</td>
+<td>8. Total Deductions</td>
 <td>₱795.00 + ₱397.50 + ₱200.00</td>
 <td>₱1,392.50</td>
 </tr>
 
 <tr>
-<td>Net Pay</td>
+<td>9. Net Pay</td>
 <td>₱15,900.00 − ₱1,392.50</td>
 <td><strong>₱14,507.50</strong></td>
 </tr>
@@ -186,12 +211,16 @@ It is refreshing and good for the body.
 </table>
 
 <div class="result">
-<h3>Final Net Pay</h3>
-<h2>₱14,507.50</h2>
+<h2>Final Answer</h2>
+<p><strong>Net Pay: ₱14,507.50</strong></p>
 </div>
 
+<a href="Commission.xlsx" download class="btn">
+Excel File
+</a>
+
 <footer>
-Kalimot kos group
+General Mathemaritc
 </footer>
 
 </div>
